@@ -47,19 +47,27 @@ Hover on edge and drag to the desired position.
 ## 1.8 Theme switcher - select on of the 9 predefined themes
 **1.8.1 Default Theme** - inspired by Photoshop interface 
 ![](https://user-images.githubusercontent.com/77888923/124272383-ecaabd80-db3e-11eb-94f8-e98ff1ced139.png)
+
 **1.8.2 One Dark 3W** - inspired by VS Code One Dark theme, inputable fields are darker than clickable 
 ![](https://user-images.githubusercontent.com/77888923/124272441-03e9ab00-db3f-11eb-9acf-6ae60e2f9ca7.png)
+
 **1.8.3 One Dark 2W** - inspired by VS Code One Dark theme, inputable fields are same color as clickable 
 ![](https://user-images.githubusercontent.com/77888923/124272467-106e0380-db3f-11eb-9c88-921724115e0d.png)
+
 **1.8.4 Dracula 3W** - inspired by VS Code Dracula theme, inputable fields are darker than clickable 
 ![](https://user-images.githubusercontent.com/77888923/124272504-1cf25c00-db3f-11eb-80fd-551502168c4c.png)
+
 **1.8.5 Dracula 2W** - inspired by VS Code Dracula theme, inputable fields are same color as clickable 
 ![](https://user-images.githubusercontent.com/77888923/124272531-28458780-db3f-11eb-9ef2-f6435ce29971.png)
+
 **1.8.6 Classic Lighter** - inspired by VS native Oxygen theme, inputable fields are same color as clickable 
 ![](https://user-images.githubusercontent.com/77888923/124272594-3bf0ee00-db3f-11eb-864a-bc7970baf303.png)
+
 **1.8.7 Dracula 2W** - inspired by VS native Oxygen theme, inputable fields are same color as clickable 
 ![](https://user-images.githubusercontent.com/77888923/124272616-457a5600-db3f-11eb-8f3c-c50ede95c123.png)
+
 **1.8.8 Moon Light** - inspired by Photoshop interface, lighter variant of default theme
 ![](https://user-images.githubusercontent.com/77888923/124272683-5c20ad00-db3f-11eb-9674-6bd2b1ec5935.png)
+
 **1.8.9 Vodka** - when you drink few drinks more than you should 
 ![](https://user-images.githubusercontent.com/77888923/124272720-68a50580-db3f-11eb-91ee-648d097e4a01.png)
