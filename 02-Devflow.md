@@ -10,10 +10,6 @@ Launch Live Server and with every save, Live Server window will do autoreload.
 Set color, number of columns, offset, gutters and breakpoints and have flexible grid system for laying your compononents 
 
 ![](https://user-images.githubusercontent.com/77888923/124289163-4d8fc100-db52-11eb-854a-3b8e69fb714f.png)
-## 2.3 Grid Guide
-Set color, number of columns, offset, gutters and breakpoints and have flexible grid system for laying your compononents 
-
-![](https://user-images.githubusercontent.com/77888923/124289163-4d8fc100-db52-11eb-854a-3b8e69fb714f.png)
 ## 2.4 Style Inspector
 View all applied styles to component id or class
 
