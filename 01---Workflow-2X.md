@@ -10,22 +10,22 @@
 ![](https://user-images.githubusercontent.com/77888923/124266854-c9c8db00-db37-11eb-8707-eefb055887fe.png)
 ---
 **Additional shortcuts:**
-* shift + a = >add
-* shift + w => wordpress
-* shift + s => helpers
-* shift + s => library
-* shift + r => reusable
-* shift + t => save as reusable
-* shift + q => wrap with div
-* shift + e => wrap with link
-* shift + x => toggle x-ray
-* shift + g => toggle grid guide
-* shift + n => New Live Server instance
+* `shift + A` = >add
+* `shift + W` => wordpress
+* `shift + S` => helpers
+* `shift + D` => library
+* `shift + R` => reusable
+* `shift + T` => save as reusable
+* `shift + Q` => wrap with div
+* `shift + E` => wrap with link
+* `shift + X` => toggle x-ray
+* `shift + G` => toggle grid guide
+* `shift + N` => New Live Server instance
 ---
-* ctrl+d => Duplicate
-* ctrl+h => History
-* ctrl+r => Rename
-* ctrl+y => Remove component  
+* `ctrl + D` => Duplicate
+* `ctrl + H` => History
+* `ctrl + R` => Rename
+* `ctrl + Y` => Remove component  
 
 ## 1.3 Adjustable Left and Right Panel:
 ![](https://user-images.githubusercontent.com/77888923/124269923-ce8f8e00-db3b-11eb-82d4-6cc77849d82d.png)
