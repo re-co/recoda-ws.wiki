@@ -21,7 +21,7 @@ Currently commander works only with div element and custom tags, and can do comm
 Make this the most powerfull feature of recoda-ws so you could write command syntax for HTML, CSS, attributes, have combo class prests like `$btn-primary` which will add classes `.mx-2.my-1..br-1.bg-primary `or `.btn.btn-primary` and you could automate your workflow using commands and 
 
 ## Why it is only working with divs?
-You wanna add `<a> `tag, Oxygen has button, text link and link wrapper which are using that tag, so it in future we need to decide which component will add >a command  (eg. a = > link wrapper, abutton = > button component with a tag, alink => text link with <a> tag)
+You wanna add `<a>` tag, Oxygen has button, text link and link wrapper which are using that tag, so it in future we need to decide which component will add >a command  (eg. a = > link wrapper, abutton = > button component with a tag, alink => text link with <a> tag)
 
 ## What commands are currently supported?
 `>` add child  ||
