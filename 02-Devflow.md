@@ -1,4 +1,4 @@
-## 2.1 X-ray Mode
+## 2.1 X-Mode
 A grayscale view of your site's canvas that visually displays each element's border.
 
 ![](https://user-images.githubusercontent.com/77888923/124289096-37820080-db52-11eb-8d1c-ec4a9a19e2d6.png)
